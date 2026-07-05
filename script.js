@@ -1,0 +1,1 @@
+setInterval(()=>{let h=document.createElement('div');h.textContent='❤';h.style.position='fixed';h.style.left=Math.random()*100+'vw';h.style.top='-20px';document.body.appendChild(h);let y=0;let t=setInterval(()=>{y+=3;h.style.top=y+'px';if(y>innerHeight){clearInterval(t);h.remove()}},30)},500);
